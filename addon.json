@@ -3,6 +3,7 @@
   "description": "OpenAI ChatGPT API client",
   "author": "tettou771",
   "license": "MIT",
+  "platforms": ["macos", "windows", "linux"],
   "category": "ai",
   "keywords": [
     "openai",
